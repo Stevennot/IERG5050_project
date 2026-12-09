@@ -1,0 +1,16 @@
+# Local runtime, credentials and evaluation records
+.env
+.env.*
+.venv*/
+.appworld/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+output/
+tmp/
+video/
+*.mp4
+.openai/
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db

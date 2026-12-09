@@ -1,0 +1,27 @@
+.language-switch { width: fit-content; font-size: 14px; text-underline-offset: 3px; }
+aside > .language-switch { margin: 0 12px 12px; color: #e5defb; }
+:root:lang(en) { font-family: "Instrument Sans", "Segoe UI", Arial, sans-serif; }
+.intro h1 { text-wrap: balance; }
+.example-player main { padding-bottom: 48px; }
+.example-player .task > div:first-child { max-width: 100%; }
+.example-player .task h1 { max-width: 32em; }
+.example-player .playback { margin-top: 16px; }
+.example-player .playhead { flex-wrap: wrap; gap: 8px; }
+.example-player #apps { font: 600 12px/1.5 var(--mono); }
+.example-evidence { padding: 12px 14px; font-size: clamp(15px,1.4vw,21px); line-height: 1.55; }
+.example-op { display: inline-block; margin: 7px 2px 0; color: #575267; font-size: 12px; }
+#history .example-evidence { font-size: 14px; padding: 5px 8px; }
+.result-status { margin: 0; padding: 12px 15px; background: #fff0e4; color: #874015; font-size: 17px; }
+.result-status.pass { background: #e6f2eb; color: #205c45; }
+#ending { margin: 12px 0 20px; }
+#ending a { padding: 8px 12px; border-radius: 7px; background: #45395f; color: white; text-decoration: none; }
+#ending a[hidden] { display: none; }
+#actions .feed-row { animation: step-in .22s ease-out; }
+@keyframes step-in { from { opacity: .25; transform: translateY(-5px); } to { opacity: 1; transform: none; } }
+@media (max-width: 740px) {
+  aside > .language-switch { position: absolute; top: 12px; right: 12px; }
+  #feed-heads .group-name, .proof-row { flex-wrap: wrap; }
+  .example-evidence { padding: 8px; overflow-wrap: anywhere; }
+  .result-status { font-size: 14px; padding: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { #actions .feed-row { animation: none; } }

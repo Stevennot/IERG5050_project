@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>核验的成本 · StateGuard</title>
+  <link rel="stylesheet" href="../assets/comparison.css">
+  <link rel="stylesheet" href="../assets/overview.css">
+  <link rel="stylesheet" href="../assets/public.css">
+  <script defer src="../assets/navigation.js"></script>
+</head>
+<body class="overview closing">
+  <a class="skip" href="#conclusion">跳到演示结语</a>
+  <aside>
+    <a class="brand" href="index.html"><span class="shield" aria-hidden="true">✓</span>StateGuard</a>
+    <a class="language-switch" href="../closing.html" lang="en" hreflang="en">English</a>
+    <nav class="contents" aria-label="演示导航">
+      <a href="index.html">项目概览</a>
+      <a href="index.html#showcases">案例回放</a>
+      <a href="closing.html" aria-current="page">演示结语</a>
+    </nav>
+    <div class="side-foot"><i></i> StateGuard · IERG5050</div>
+  </aside>
+  <main id="conclusion">
+    <div class="intro closing-intro">
+      <h1>核验的成本</h1>
+      <p>读回应用记录需要额外调用。拿到足够的证据后，程序可以直接核对结果，省去模型再次判断的开销。</p>
+    </div>
+    <div class="closing-grid">
+      <section class="metric-panel completion">
+        <h2>每题平均应用调用</h2>
+        <p>跨应用主实验 · 24 题</p>
+        <dl class="score-pair">
+          <div><dt>StateGuard</dt><dd><strong>21.7</strong><small>次 / 题</small></dd></div>
+          <div><dt>ReAct</dt><dd><strong>14.6</strong><small>次 / 题</small></dd></div>
+        </dl>
+      </section>
+      <section class="shopping-panel">
+        <h2>每题平均模型用量</h2>
+        <table class="study-scores">
+          <caption>输入与输出合计，单位为万 token</caption>
+          <thead><tr><th scope="col">任务</th><th scope="col">StateGuard</th><th scope="col">ReAct</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">跨应用主实验 · 24 题</th><td>1.51</td><td>4.07</td></tr>
+            <tr><th scope="row">购物扩展实验中的 6 题</th><td>27.47</td><td>20.41</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+    <section class="budget-study" id="per-file-checks" aria-labelledby="per-file-title">
+      <div>
+        <h2 id="per-file-title">无法批量读取时，每份文件都要查一次</h2>
+        <p>备份笔记时，一次就能列出目录。要确认正文也保存完整，AppWorld 的文件读取接口每次只接受一个文件路径。</p>
+      </div>
+      <table class="budget-table">
+        <caption>StateGuard 备份 28 篇笔记的一次运行</caption>
+        <tbody>
+          <tr><th scope="row">读回 28 份备份的正文</th><td><strong>28 次应用调用</strong></td></tr>
+          <tr><th scope="row">完成整项备份任务</th><td>1 轮模型调用</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="overview-section" aria-labelledby="takeaway-title">
+      <h2 id="takeaway-title">什么时候可以告诉用户「完成了」？</h2>
+      <p class="lead">账本可以确认实际金额，订单明细可以核对型号，发件箱可以逐人确认邀请。StateGuard 读回这些记录，尝试修复明确的缺漏，并报告仍然无法核实的结果。</p>
+    </section>
+    <a class="text-link closing-back" href="index.html#showcases">← 返回案例回放</a>
+  </main>
+</body>
+</html>

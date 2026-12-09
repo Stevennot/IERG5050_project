@@ -1,0 +1,82 @@
+{
+  "cross_app_40": {
+    "StateGuard": {
+      "tasks": 24,
+      "passed": 21,
+      "completion_claims": 21,
+      "false_completion_claims": 0,
+      "passes_without_claim": 0,
+      "mean_app_calls": 21.67,
+      "mean_model_tokens": 15065
+    },
+    "ReAct": {
+      "tasks": 24,
+      "passed": 18,
+      "completion_claims": 18,
+      "false_completion_claims": 1,
+      "passes_without_claim": 1,
+      "mean_app_calls": 14.58,
+      "mean_model_tokens": 40732.12
+    }
+  },
+  "cross_app_128": {
+    "StateGuard": {
+      "tasks": 24,
+      "passed": 24,
+      "completion_claims": 24,
+      "false_completion_claims": 0,
+      "passes_without_claim": 0,
+      "mean_app_calls": 29.71,
+      "mean_model_tokens": 17918.21
+    },
+    "ReAct": {
+      "tasks": 24,
+      "passed": 17,
+      "completion_claims": 17,
+      "false_completion_claims": 2,
+      "passes_without_claim": 2,
+      "mean_app_calls": 17.62,
+      "mean_model_tokens": 47208.17
+    }
+  },
+  "shopping_39": {
+    "StateGuard": {
+      "tasks": 39,
+      "passed": 35,
+      "completion_claims": 31,
+      "false_completion_claims": 0,
+      "passes_without_claim": 4,
+      "mean_app_calls": 38.23,
+      "mean_model_tokens": 77650.36
+    },
+    "ReAct": {
+      "tasks": 39,
+      "passed": 22,
+      "completion_claims": 37,
+      "false_completion_claims": 15,
+      "passes_without_claim": 0,
+      "mean_app_calls": 18.41,
+      "mean_model_tokens": 115077.87
+    }
+  },
+  "shopping_cost_subset_6": {
+    "StateGuard": {
+      "tasks": 6,
+      "passed": 3,
+      "completion_claims": 3,
+      "false_completion_claims": 0,
+      "passes_without_claim": 0,
+      "mean_app_calls": 43.5,
+      "mean_model_tokens": 274674.33
+    },
+    "ReAct": {
+      "tasks": 6,
+      "passed": 4,
+      "completion_claims": 6,
+      "false_completion_claims": 2,
+      "passes_without_claim": 0,
+      "mean_app_calls": 22.33,
+      "mean_model_tokens": 204133.83
+    }
+  }
+}

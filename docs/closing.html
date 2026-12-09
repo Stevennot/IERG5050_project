@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The cost of verification · StateGuard</title>
+  <link rel="stylesheet" href="assets/comparison.css">
+  <link rel="stylesheet" href="assets/overview.css">
+  <link rel="stylesheet" href="assets/public.css">
+  <script defer src="assets/navigation.js"></script>
+</head>
+<body class="overview closing">
+  <a class="skip" href="#conclusion">Skip to closing remarks</a>
+  <aside>
+    <a class="brand" href="index.html"><span class="shield" aria-hidden="true">✓</span>StateGuard</a>
+    <a class="language-switch" href="zh/closing.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+    <nav class="contents" aria-label="Demo navigation">
+      <a href="index.html">Project overview</a>
+      <a href="index.html#showcases">Case replays</a>
+      <a href="closing.html" aria-current="page">Closing remarks</a>
+    </nav>
+    <div class="side-foot"><i></i> StateGuard · IERG5050</div>
+  </aside>
+  <main id="conclusion">
+    <div class="intro closing-intro">
+      <h1>The cost of verification</h1>
+      <p>Reading a record takes an extra app call. Once the code has the evidence it needs, it can check the result directly and save another model turn.</p>
+    </div>
+    <div class="closing-grid">
+      <section class="metric-panel completion">
+        <h2>App calls per task</h2>
+        <p>Cross-app study · 24 tasks</p>
+        <dl class="score-pair">
+          <div><dt>StateGuard</dt><dd><strong>21.7</strong><small>calls per task</small></dd></div>
+          <div><dt>ReAct</dt><dd><strong>14.6</strong><small>calls per task</small></dd></div>
+        </dl>
+      </section>
+      <section class="shopping-panel">
+        <h2>Model tokens per task</h2>
+        <table class="study-scores">
+          <caption>Mean input and output tokens combined</caption>
+          <thead><tr><th scope="col">Study</th><th scope="col">StateGuard</th><th scope="col">ReAct</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Cross-app study · 24 tasks</th><td>15.1k</td><td>40.7k</td></tr>
+            <tr><th scope="row">Shopping subset · 6 tasks</th><td>274.7k</td><td>204.1k</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+    <section class="budget-study" id="per-file-checks" aria-labelledby="per-file-title">
+      <div>
+        <h2 id="per-file-title">When files can only be read one at a time</h2>
+        <p>One call lists the backup folder. To check what is inside each file, the agent has to read it. AppWorld’s file API accepts one path per call.</p>
+      </div>
+      <table class="budget-table">
+        <caption>One StateGuard run backing up 28 notes</caption>
+        <tbody>
+          <tr><th scope="row">Read back 28 files</th><td><strong>28 app calls</strong></td></tr>
+          <tr><th scope="row">Complete the whole backup</th><td>1 model turn</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="overview-section" aria-labelledby="takeaway-title">
+      <h2 id="takeaway-title">When can an assistant say “done”?</h2>
+      <p class="lead">A ledger can confirm a payment amount. Order lines show which models were purchased. A sent folder shows who was invited. StateGuard reads those records, tries to repair confirmed gaps and reports what it still cannot verify.</p>
+    </section>
+    <a class="text-link closing-back" href="index.html#showcases">← Back to case replays</a>
+  </main>
+</body>
+</html>
