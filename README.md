@@ -8,7 +8,7 @@ StateGuard helps an AI assistant check what actually changed across apps before 
 
 Open [the English overview](docs/index.html) or [the Chinese overview](docs/zh/index.html) directly in a browser. The site works offline. Each example has two synchronized lanes. Use the arrow buttons or keyboard to step through the actions, then compare the final records with the request.
 
-The three public examples use fictional records and scripted actions authored for this website. They illustrate amount selection, order completeness and recipient matching. The measured results below come from separate experiments on official AppWorld tasks.
+The ten public examples use fictional records and scripted actions authored for this website. The first three cover payment amounts, order completeness and invitation recipients. The rest cover private transfers, note backups, missing receipts, camp supplies, friends lists, playlist follow-up and cart restoration. The receipt example uses an execute-only control. The cart example illustrates a failure of an early StateGuard workflow. The measured results below come from separate experiments on official AppWorld tasks.
 
 ## Experiments
 

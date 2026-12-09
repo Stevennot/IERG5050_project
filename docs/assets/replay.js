@@ -1,6 +1,7 @@
 "use strict";
 
 const byId = id => document.getElementById(id);
+const [controlName, guardedName] = document.querySelectorAll("#feed-heads .group-name strong");
 const ids = Object.keys(examples);
 let currentId, position, timer;
 
@@ -83,6 +84,8 @@ function render() {
   if (position === last) stop();
   byId("title").textContent = ex.query;
   byId("apps").textContent = ex.apps.join(" × ");
+  controlName.textContent = ex.leftName || "ReAct";
+  guardedName.textContent = ex.rightName || "StateGuard";
   document.title = ex.name + " · StateGuard";
   for (const link of byId("cases").children) {
     if (link.hash === "#" + currentId + "/0") link.setAttribute("aria-current","page");
